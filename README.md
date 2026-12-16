@@ -47,7 +47,7 @@ The bottom line: manual work doesn't scale, and by 2030 it becomes a liability. 
 - **LinkedIn:** https://www.linkedin.com/in/imtayyebahmad/
 - **Website:** https://imtayyebahmad.com/
 - **Blog:** https://homeorganizedfinds.blogspot.com/
-- **YouTube — tutorials:** https://www.youtube.com/@Imtayyebahmad
+- **MuftFlow — AI Automation Tutorials:** https://www.youtube.com/@muftflow
 - **YouTube — Vault of Ruins:** https://www.youtube.com/@vaultofruins
 - **YouTube — Beatbound:** https://www.youtube.com/@beatboundplay
 - **YouTube — Sharp Wolf:** https://www.youtube.com/@TheSharpWolf-143
